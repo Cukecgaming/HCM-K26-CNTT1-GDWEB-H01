@@ -1,10 +1,11 @@
-Mã đề: Đề thi 03 – Mèo Mập Pet Spa
-Họ tên: Nguyễn Đình Nguyên
-Lớp: CNTT1-K26
-Link repository: https://github.com/Cukecgaming/CNTT1-K26_GDWeb_H01
-Công cụ AI đã dùng (ChatGPT/Claude/Gemini): Gemini
-Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:
-[Dán link Share cuộc trò chuyện này vào đây]
+- **Mã đề:** 03
+- **Họ tên:** NGUYỄN ĐÌNH NGUYÊN
+- **Lớp:** CNTT1-K26
+- **Link repository:**https://github.com/Cukecgaming/HCM-K26-CNTT1-GDWEB-H01.git
+- **Hệ điều hành (Windows/macOS):**
+- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
+
+https://share.gemini.google/Ww9yl1nwV2ww
 
 4.7. Responsive mobile-first
 - [x] Ảnh co giãn (max-width: 100%; height: auto;)
