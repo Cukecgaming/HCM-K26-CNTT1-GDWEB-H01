@@ -3,7 +3,7 @@
 - **Mã đề:** 03
 - **Họ tên:** NGUYỄN ĐÌNH NGUYÊN
 - **Lớp:** CNTT1-K26
-- **Link repository:**
+- **Link repository:**https://github.com/Cukecgaming/HCM-K26-CNTT1-GDWEB-H01.git
 - **Hệ điều hành (Windows/macOS):**
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
 
